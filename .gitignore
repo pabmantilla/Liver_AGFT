@@ -1,0 +1,33 @@
+# Slurm logs
+slurm_logs/
+*.out
+*.err
+
+# alphagenome_ft (separate repo)
+alphagenome_ft/
+
+# Large data files
+Data/
+
+# Model checkpoints & weights
+checkpoints/
+.weights/
+
+# Virtual environment
+.alpha_genome_venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Figures (generated output)
+figures/
+Zero-shot_figures/
+
+# Claude settings
+.claude/
